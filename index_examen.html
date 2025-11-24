@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario de Fundamentos de Ciberseguridad</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="index_examen.css">
+</head>
+<body>
+    <div class="container my-5">
+        <header class="text-center mb-5">
+            <h1 class="display-4 text-primary">Cuestionario de Fundamentos de Ciberseguridad</h1>
+            <p class="lead">Responde las siguientes 20 preguntas sobre ciberseguridad. ¡Mucha suerte!</p>
+            <hr>
+        </header>
+        
+        <div id="results">
+            </div>
+
+        <form id="quizForm">
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">1. ¿Qué se conoce como un intento deliberado de robar información a través de correos electrónicos fraudulentos que parecen legítimos?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question1" id="q1_optA" value="A" required>
+                        <label class="form-check-label" for="q1_optA">A. Ransomware</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question1" id="q1_optB" value="B">
+                        <label class="form-check-label" for="q1_optB">B. Phishing</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question1" id="q1_optC" value="C">
+                        <label class="form-check-label" for="q1_optC">C. Ataque de Denegación de Servicio (DoS)</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question1" id="q1_optD" value="D">
+                        <label class="form-check-label" for="q1_optD">D. Malware</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">2. ¿Cuál es el propósito principal de un **Firewall** en una red?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question2" id="q2_optA" value="A" required>
+                        <label class="form-check-label" for="q2_optA">A. Aumentar la velocidad de internet.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question2" id="q2_optB" value="B">
+                        <label class="form-check-label" for="q2_optB">B. Filtrar el tráfico de red y bloquear el acceso no autorizado.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question2" id="q2_optC" value="C">
+                        <label class="form-check-label" for="q2_optC">C. Crear copias de seguridad de datos.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question2" id="q2_optD" value="D">
+                        <label class="form-check-label" for="q2_optD">D. Cifrar todos los archivos del sistema.</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">3. ¿Qué pilar de la Ciberseguridad garantiza que la información sea precisa y no haya sido modificada sin autorización?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question3" id="q3_optA" value="A" required>
+                        <label class="form-check-label" for="q3_optA">A. Confidencialidad</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question3" id="q3_optB" value="B">
+                        <label class="form-check-label" for="q3_optB">B. Integridad</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question3" id="q3_optC" value="C">
+                        <label class="form-check-label" for="q3_optC">C. Disponibilidad</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question3" id="q3_optD" value="D">
+                        <label class="form-check-label" for="q3_optD">D. Resiliencia</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">4. El **Ransomware** es un tipo de software malicioso diseñado para:</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question4" id="q4_optA" value="A" required>
+                        <label class="form-check-label" for="q4_optA">A. Monitorear la actividad del teclado (keylogging).</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question4" id="q4_optB" value="B">
+                        <label class="form-check-label" for="q4_optB">B. Cifrar los archivos de la víctima y pedir un rescate.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question4" id="q4_optC" value="C">
+                        <label class="form-check-label" for="q4_optC">C. Acelerar el procesamiento de datos.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question4" id="q4_optD" value="D">
+                        <label class="form-check-label" for="q4_optD">D. Bloquear sitios web no seguros.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">5. ¿Qué método de autenticación requiere **dos o más** formas de verificación independientes para acceder a un sistema?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question5" id="q5_optA" value="A" required>
+                        <label class="form-check-label" for="q5_optA">A. Contraseña única</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question5" id="q5_optB" value="B">
+                        <label class="form-check-label" for="q5_optB">B. Autenticación de Múltiples Factores (MFA)</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question5" id="q5_optC" value="C">
+                        <label class="form-check-label" for="q5_optC">C. Biometría simple</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question5" id="q5_optD" value="D">
+                        <label class="form-check-label" for="q5_optD">D. Tokens de sesión</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">6. Un ataque de **Denegación de Servicio Distribuido (DDoS)** busca:</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question6" id="q6_optA" value="A" required>
+                        <label class="form-check-label" for="q6_optA">A. Robar contraseñas cifradas.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question6" id="q6_optB" value="B">
+                        <label class="form-check-label" for="q6_optB">B. Hacer que un servicio en línea quede inaccesible saturándolo con tráfico.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question6" id="q6_optC" value="C">
+                        <label class="form-check-label" for="q6_optC">C. Instalar un backdoor en el servidor.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question6" id="q6_optD" value="D">
+                        <label class="form-check-label" for="q6_optD">D. Cifrar la comunicación del usuario.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">7. ¿Cuál es la forma más común de propagación de un **gusano** (worm) informático?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question7" id="q7_optA" value="A" required>
+                        <label class="form-check-label" for="q7_optA">A. Se adjunta a un archivo legítimo y requiere la intervención del usuario para ejecutarse.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question7" id="q7_optB" value="B">
+                        <label class="form-check-label" for="q7_optB">B. Se replica de forma autónoma a través de una red sin intervención humana.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question7" id="q7_optC" value="C">
+                        <label class="form-check-label" for="q7_optC">C. Engaña al usuario haciéndole creer que es un software útil (Caballo de Troya).</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question7" id="q7_optD" value="D">
+                        <label class="form-check-label" for="q7_optD">D. Solo afecta a sistemas operativos Linux.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">8. ¿Qué protocolo se utiliza para proporcionar una conexión **segura y cifrada** entre un navegador y un servidor web?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question8" id="q8_optA" value="A" required>
+                        <label class="form-check-label" for="q8_optA">A. HTTP</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question8" id="q8_optB" value="B">
+                        <label class="form-check-label" for="q8_optB">B. FTP</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question8" id="q8_optC" value="C">
+                        <label class="form-check-label" for="q8_optC">C. HTTPS</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question8" id="q8_optD" value="D">
+                        <label class="form-check-label" for="q8_optD">D. TCP/IP</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">9. Un **"Zero-Day"** es una vulnerabilidad:</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question9" id="q9_optA" value="A" required>
+                        <label class="form-check-label" for="q9_optA">A. Que ha sido parcheada hace más de un año.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question9" id="q9_optB" value="B">
+                        <label class="form-check-label" for="q9_optB">B. Que solo afecta a sistemas operativos antiguos.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question9" id="q9_optC" value="C">
+                        <label class="form-check-label" for="q9_optC">C. Desconocida para el proveedor de software y para la cual no existe un parche.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question9" id="q9_optD" value="D">
+                        <label class="form-check-label" for="q9_optD">D. Descubierta por un analista de seguridad.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">10. ¿Cuál es la **mejor práctica** para proteger la privacidad de los datos sensibles en reposo (almacenados)?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question10" id="q10_optA" value="A" required>
+                        <label class="form-check-label" for="q10_optA">A. Ocultar los archivos.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question10" id="q10_optB" value="B">
+                        <label class="form-check-label" for="q10_optB">B. Utilizar nombres de archivo complejos.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question10" id="q10_optC" value="C">
+                        <label class="form-check-label" for="q10_optC">C. Cifrar el disco o los archivos.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question10" id="q10_optD" value="D">
+                        <label class="form-check-label" for="q10_optD">D. Guardarlos en una carpeta compartida en la red.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">11. ¿Qué tipo de ataque se aprovecha de la confianza humana para obtener información confidencial, a menudo sin usar tecnología?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question11" id="q11_optA" value="A" required>
+                        <label class="form-check-label" for="q11_optA">A. Explotación de software</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question11" id="q11_optB" value="B">
+                        <label class="form-check-label" for="q11_optB">B. Ataque de fuerza bruta</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question11" id="q11_optC" value="C">
+                        <label class="form-check-label" for="q11_optC">C. Ingeniería social</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question11" id="q11_optD" value="D">
+                        <label class="form-check-label" for="q11_optD">D. Inyección SQL</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">12. ¿Cuál es el riesgo de conectarse a una red **Wi-Fi pública** sin una VPN?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question12" id="q12_optA" value="A" required>
+                        <label class="form-check-label" for="q12_optA">A. Solo se puede navegar a sitios web no cifrados.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question12" id="q12_optB" value="B">
+                        <label class="form-check-label" for="q12_optB">B. Los datos enviados pueden ser interceptados (Man-in-the-Middle).</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question12" id="q12_optC" value="C">
+                        <label class="form-check-label" for="q12_optC">C. El dispositivo se reiniciará automáticamente.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question12" id="q12_optD" value="D">
+                        <label class="form-check-label" for="q12_optD">D. Se reduce la velocidad de la conexión a internet.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">13. ¿Qué representa el término **"Parcheo"** en ciberseguridad?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question13" id="q13_optA" value="A" required>
+                        <label class="form-check-label" for="q13_optA">A. Desinstalar software antiguo.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question13" id="q13_optB" value="B">
+                        <label class="form-check-label" for="q13_optB">B. La aplicación de correcciones a un software para solucionar fallos o vulnerabilidades.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question13" id="q13_optC" value="C">
+                        <label class="form-check-label" for="q13_optC">C. Crear copias de seguridad.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question13" id="q13_optD" value="D">
+                        <label class="form-check-label" for="q13_optD">D. Cambiar la interfaz gráfica del sistema.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">14. Un **VPN** (Red Privada Virtual) se utiliza principalmente para:</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question14" id="q14_optA" value="A" required>
+                        <label class="form-check-label" for="q14_optA">A. Bloquear anuncios en sitios web.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question14" id="q14_optB" value="B">
+                        <label class="form-check-label" for="q14_optB">B. Crear un túnel cifrado para proteger la comunicación a través de internet.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question14" id="q14_optC" value="C">
+                        <label class="form-check-label" for="q14_optC">C. Detectar y eliminar virus.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question14" id="q14_optD" value="D">
+                        <label class="form-check-label" for="q14_optD">D. Almacenar copias de seguridad en la nube.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">15. ¿Qué es un **"Caballo de Troya"** (Trojan Horse)?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question15" id="q15_optA" value="A" required>
+                        <label class="form-check-label" for="q15_optA">A. Un virus que se adjunta a documentos de texto.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question15" id="q15_optB" value="B">
+                        <label class="form-check-label" for="q15_optB">B. Software que parece legítimo, pero contiene código malicioso oculto.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question15" id="q15_optC" value="C">
+                        <label class="form-check-label" for="q15_optC">C. Un programa de cifrado de archivos.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question15" id="q15_optD" value="D">
+                        <label class="form-check-label" for="q15_optD">D. Un tipo de ataque DoS.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">16. Una **contraseña robusta** (fuerte) generalmente debe incluir:</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question16" id="q16_optA" value="A" required>
+                        <label class="form-check-label" for="q16_optA">A. Solo letras minúsculas.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question16" id="q16_optB" value="B">
+                        <label class="form-check-label" for="q16_optB">B. Combinación de mayúsculas, minúsculas, números y símbolos, y ser larga.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question16" id="q16_optC" value="C">
+                        <label class="form-check-label" for="q16_optC">C. El nombre de la mascota.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question16" id="q16_optD" value="D">
+                        <label class="form-check-label" for="q16_optD">D. Menos de 6 caracteres.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">17. ¿Qué término describe la práctica de **limitar los privilegios** de un usuario solo a lo estrictamente necesario para su trabajo?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question17" id="q17_optA" value="A" required>
+                        <label class="form-check-label" for="q17_optA">A. Autenticación de Múltiples Factores</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question17" id="q17_optB" value="B">
+                        <label class="form-check-label" for="q17_optB">B. Principio de Mínimo Privilegio</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question17" id="q17_optC" value="C">
+                        <label class="form-check-label" for="q17_optC">C. Cifrado de extremo a extremo</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question17" id="q17_optD" value="D">
+                        <label class="form-check-label" for="q17_optD">D. Balanceo de carga</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">18. ¿Cuál es el principal objetivo de un software **Spyware**?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question18" id="q18_optA" value="A" required>
+                        <label class="form-check-label" for="q18_optA">A. Mostrar publicidad invasiva.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question18" id="q18_optB" value="B">
+                        <label class="form-check-label" for="q18_optB">B. Bloquear el acceso a archivos del sistema.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question18" id="q18_optC" value="C">
+                        <label class="form-check-label" for="q18_optC">C. Recolectar información sobre el usuario sin su conocimiento.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question18" id="q18_optD" value="D">
+                        <label class="form-check-label" for="q18_optD">D. Optimizar el rendimiento del sistema.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">19. ¿Cuál de estos es un buen ejemplo de una **"Contraseña de Acceso Único"** (OTP)?</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question19" id="q19_optA" value="A" required>
+                        <label class="form-check-label" for="q19_optA">A. Una clave de 12 caracteres generada aleatoriamente.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question19" id="q19_optB" value="B">
+                        <label class="form-check-label" for="q19_optB">B. Un código de 6 dígitos enviado a tu teléfono móvil por un tiempo limitado.</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question19" id="q19_optC" value="C">
+                        <label class="form-check-label" for="q19_optC">C. La respuesta a una pregunta de seguridad.</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question19" id="q19_optD" value="D">
+                        <label class="form-check-label" for="q19_optD">D. El número de identificación de tu dispositivo.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4 shadow-sm quiz-question">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">20. El proceso de **cifrado** convierte la información de un formato legible a un formato:</h5>
+                </div>
+                <div class="card-body">
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question20" id="q20_optA" value="A" required>
+                        <label class="form-check-label" for="q20_optA">A. Comprimido (ZIP).</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question20" id="q20_optB" value="B">
+                        <label class="form-check-label" for="q20_optB">B. De solo lectura (Read-only).</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="question20" id="q20_optC" value="C">
+                        <label class="form-check-label" for="q20_optC">C. Ilegible (texto cifrado o *ciphertext*).</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="question20" id="q20_optD" value="D">
+                        <label class="form-check-label" for="q20_optD">D. Público.</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="d-grid gap-2 my-5">
+                <button type="submit" class="btn btn-success btn-lg">Finalizar Examen y Ver Resultados</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+:root {
+  --verde: #b5ead7;
+  --azul: #b3e5fc;
+  --blanco: #ffffff;
+  --oscuro: #235347;
+  --gris: #f2f2f2;
+}
+
+body {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  background: url("https://images.unsplash.com/photo-1517245386807-bb43f82c33c4") center/cover no-repeat;
+  color: #333;
+  margin: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: 60px auto;
+  background: var(--blanco);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+h1 {
+  background-color: var(--oscuro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.section {
+  margin-top: 20px;
+  background-color: var(--gris);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.fila {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  background-color: var(--verde);
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #9adbc1;
+}
+
+.hidden {
+  display: none;
+}
+
+.yape-img {
+  width: 200px;
+  display: block;
+  margin: 10px auto;
+}
+
+.pagar-btn {
+  width: 100%;
+  font-size: 1.1em;
+  margin-top: 20px;
+  background-color: var(--azul);
+}
+
+.total-pendiente {
+  background-color: #e0f7fa;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+}

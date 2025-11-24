@@ -1,0 +1,183 @@
+/* === ESTILOS GENERALES === */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+background: url('cursos.jpg') no-repeat center center/cover;
+  color: #f1f1f1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout {
+  display: flex;
+  flex: 1;
+}
+
+/* === SIDEBAR === */
+.sidebar {
+  width: 230px;
+  background-color: #1f2833;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  color: #45a29e;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.sidebar li {
+  margin: 15px 0;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #c5c6c7;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  color: #66fcf1;
+}
+
+/* === CONTENIDO PRINCIPAL === */
+.main-content {
+  flex: 1;
+  padding: 30px 50px;
+  background-color: #0b0c10;
+}
+
+.course-header {
+  border-bottom: 1px solid #45a29e;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.course-header h1 {
+  color: #66fcf1;
+  margin: 0;
+}
+
+.course-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.description {
+  flex: 1;
+  min-width: 280px;
+}
+
+.certificate {
+  background-color: #1f2833;
+  border: 1px solid #45a29e;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 35%;
+  min-width: 250px;
+}
+
+.certificate button {
+  margin-top: 10px;
+  background-color: #45a29e;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.certificate button:hover {
+  background-color: #66fcf1;
+  color: #0b0c10;
+}
+
+/* === CLASES === */
+.classes {
+  margin-top: 40px;
+}
+
+.class {
+  background-color: #1f2833;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border-left: 5px solid #45a29e;
+  transition: transform 0.2s;
+}
+
+.class:hover {
+  transform: scale(1.02);
+}
+
+.class h3 {
+  color: #66fcf1;
+  margin: 0;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: #1f2833;
+  text-align: center;
+  padding: 15px;
+  color: #66fcf1;
+  font-size: 14px;
+  margin-top: auto;
+}
+
+.exam-btn:hover {
+  background-color: #45a29e;
+  color: #fff;.exam-btn {
+  background-color: #66fcf1;
+  color: #0b0c10;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.exam-btn:hover {
+  background-color: #45a29e;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+  transform: scale(1.05);
+}
+
+.class-btn {
+  display: inline-block;
+  background-color: #4caf50;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 10px;
+}
+
+.class-btn:hover {
+  background-color: #388e3c;
+  transform: scale(1.05);
+}

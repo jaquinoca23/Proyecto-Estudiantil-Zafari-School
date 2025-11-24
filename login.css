@@ -1,0 +1,94 @@
+/* Fondo con degradado */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     background: url('login\ niños.jpg') no-repeat center center/cover;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor del formulario */
+.contenedor {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Animación al aparecer */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Título */
+.contenedor h1 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Formulario */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Etiquetas */
+.formulario label {
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+}
+
+/* Inputs */
+.formulario input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: all 0.3s;
+    background: #f9f9f9;
+}
+
+.formulario input:focus {
+    border: 1px solid #2575fc;
+    box-shadow: 0px 0px 6px rgba(37, 117, 252, 0.5);
+    background: #fff;
+    outline: none;
+}
+
+/* Botón */
+.formulario button {
+    padding: 14px;
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.formulario button:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 5px 15px rgba(37, 117, 252, 0.4);
+}
+
+/* Mensaje de resultado */
+#resultado {
+    margin-top: 18px;
+    font-size: 14px;
+    font-weight: bold;
+}
+

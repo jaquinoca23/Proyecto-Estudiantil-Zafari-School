@@ -1,0 +1,192 @@
+/* --- ESTILOS GENERALES --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('niños.jpg') no-repeat center center/cover;
+  color: white;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.container {
+  display: flex;
+  width: 90%;
+  max-width: 1000px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* --- SECCIÓN IZQUIERDA --- */
+.left-section {
+  flex: 1;
+  padding: 50px 30px;
+  text-align: center;
+  position: relative;
+}
+
+.left-section h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.left-section p {
+  margin-bottom: 30px;
+}
+
+.btn-login {
+  background: #4e4ffa;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background: #2f2ff5;
+}
+
+.arrow {
+  width: 50px;
+  height: 50px;
+  border-left: 5px solid white;
+  border-bottom: 5px solid white;
+  transform: rotate(225deg);
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) rotate(225deg);
+}
+
+/* --- SECCIÓN DERECHA --- */
+.right-section {
+  flex: 1;
+  background: rgba(20, 20, 20, 0.8);
+  padding: 50px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.right-section h2 {
+  margin-bottom: 20px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 1.5rem;
+  border: 1px solid white;
+  border-radius: 50%;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: white;
+  color: black;
+}
+
+form {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid white;
+  color: white;
+  padding: 10px;
+  outline: none;
+  font-size: 1rem;
+}
+
+form input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.btn-register {
+  background: white;
+  color: black;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-register:hover {
+  background: #d4d4d4;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    width: 95%;
+  }
+
+  .left-section, .right-section {
+    padding: 40px 25px;
+  }
+
+  .left-section h1 {
+    font-size: 1.7rem;
+  }
+
+  .arrow {
+    display: none;
+  }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+  .container {
+    border-radius: 10px;
+  }
+
+  .left-section, .right-section {
+    padding: 30px 20px;
+  }
+
+  .left-section h1 {
+    font-size: 1.4rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+
+  .btn-login, .btn-register {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .social-icons a {
+    font-size: 1.2rem;
+    padding: 8px;
+  }
+}

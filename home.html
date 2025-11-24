@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safari School - Dashboard</title>
+
+  <!-- Bootstrap CSS -->
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <!-- HEADER -->
+  <header class="navbar navbar-expand-lg navbar-dark bg-primary px-4">
+    <a class="navbar-brand fw-bold" href="#">🐾 Safari School</a>
+    <form class="d-flex ms-auto" role="search">
+      <input class="form-control me-2" type="search" placeholder="Buscar cursos..." aria-label="Buscar">
+    </form>
+    <div class="d-flex align-items-center">
+      <span class="me-3 fs-5">🔔</span>
+      <div class="fs-4" title="Mi perfil">👦</div>
+    </div>
+  </header>
+
+  <div class="container-fluid">
+    <div class="row">
+      <!-- NAVBAR LATERAL -->
+      <aside class="col-md-3 col-lg-2 bg-white border-end vh-100 p-3">
+        <nav class="nav flex-column">
+          <a href="#" class="nav-link active text-primary fw-semibold mb-2">
+            🏠 Inicio
+          </a>
+          <a href="ruta.html" class="nav-link mb-2" target="_blank">
+            📚 Mis Cursos
+          </a>
+          <a href="#" class="nav-link mb-2">
+            📝 Mis Certificados
+          </a>
+          <a href="#" class="nav-link mb-3">
+            ⚙️ Ajustes
+          </a>
+          <hr>
+          <button class="btn btn-success w-100" onclick="window.location.href='pago.html'">
+            ➕ Agregar Curso
+          </button>
+        </nav>
+      </aside>
+
+      <!-- CONTENIDO PRINCIPAL -->
+      <main class="col-md-9 col-lg-10 p-4">
+        <!-- Bienvenida -->
+        <section class="text-center mb-4">
+          <h1>¡Hola, Campeón! 🖐</h1>
+          <p class="lead text-muted">¡Prepárate para tu próxima aventura en Safari School!</p>
+        </section>
+
+        <!-- Cursos Activos -->
+        <section class="mb-5">
+          <h2 class="mb-3">📘 Tus Cursos Activos</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <h5 class="card-title">🖥️ Fundamentos de Ciberseguridad</h5>
+                  <p class="card-text">Progreso: 0%</p>
+                  <button class="btn btn-primary w-100" onclick="window.location.href='curso.html'">Continuar</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <h5 class="card-title"> 🛡️ Seguridad en Redes</h5>
+                  <p class="card-text">Progreso: 0%</p>
+                  <button class="btn btn-primary w-100">Continuar</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <h5 class="card-title">🔒 Gestión de Contraseñas y Accesos</h5>
+                  <p class="card-text">Progreso: 0%</p>
+                  <button class="btn btn-primary w-100" onclick="window.location.href='aa.html'">Continuar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Misiones -->
+        <section class="mb-5">
+          <h2 class="mb-3">🧩 Misiones Diarias</h2>
+          <ul class="list-group">
+            <li class="list-group-item">✅ Completa tu curso de hoy</li>
+            <li class="list-group-item">🔓 Resuelve un mini reto de lógica</li>
+            <li class="list-group-item">🎁 Gana 10 puntos por completar 2 lecciones</li>
+          </ul>
+        </section>
+
+        <!-- Logros -->
+        <section class="mb-5">
+          <h2 class="mb-3">🏅 Tus Logros</h2>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge bg-warning text-dark p-3">🥇 Maestro de Scratch</span>
+            <span class="badge bg-info text-dark p-3">🧠 Lógico del día</span>
+            <span class="badge bg-success p-3">🦁 Explorador Nivel 3</span>
+          </div>
+        </section>
+
+        <!-- Zona de juegos -->
+        <section>
+          <h2 class="mb-3">🎮 Zona de Juego / Laboratorio</h2>
+          <ul class="list-group">
+            <li class="list-group-item">🕹️ Juegos Interactivos</li>
+            <li class="list-group-item">🧪 Simuladores</li>
+            <li class="list-group-item">💻 Laboratorio de Código</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-primary text-white text-center py-3 mt-5">
+    <p class="mb-1">© 2025 Safari School - Todos los derechos reservados</p>
+    <div>
+      <a href="#" class="text-white text-decoration-none mx-2">Términos</a>
+      <a href="#" class="text-white text-decoration-none mx-2">Contacto</a>
+      <a href="#" class="text-white text-decoration-none mx-2">Ayuda</a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
